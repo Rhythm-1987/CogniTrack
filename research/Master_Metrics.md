@@ -56,10 +56,10 @@ lost, per this sprint's no-fabrication/no-silent-rewrite rule.*
 ## Demographics / Context (cross-cutting)
 | Metric | Why measured (paper) | Collected | DB | CCI |
 |---|---|---|---|---|
-| Age | Memory (Farrahi r=−.510), Attention (Deary-Liewald r=.54), Executive (MacLeod, U-shaped) | YES (Profile) | YES | Normalization input (not a raw score) |
-| Education | Memory (Farrahi r=+.293) | YES (Profile) | YES | Normalization input, Memory only |
-| Gender | Memory only (Farrahi, direction unconfirmed); explicitly NO effect on Executive (MacLeod) | YES (Profile) | YES | Normalization input, Memory only |
+| Age | Memory (Farrahi r=−.510), Attention (Deary-Liewald r=.54), Executive (MacLeod, U-shaped) | YES (Profile) | YES | Interpretive context only, Memory (no score arithmetic — see CCI.md) |
+| Education | Memory (Farrahi r=+.293) | YES (Profile) | YES | Interpretive context only, Memory (no score arithmetic — see CCI.md) |
+| Gender | Memory only (Farrahi, direction unconfirmed); explicitly NO effect on Executive (MacLeod) | YES (Profile) | YES | Interpretive context only, Memory (no score arithmetic — see CCI.md) |
 | Dominant hand | No sourced paper validates handedness as a scoring covariate (laterality ≠ handedness) | YES (Profile) | YES | NO |
 | Native language | Plausible confound for word-based Memory task, not tested by any sourced paper | YES (Profile) | YES | CONF only |
 | Sleep/stress/caffeine/mood/glasses/distractions/medication | Face-valid state confounds; not quantified by any of the 7 sourced papers | YES (session check-in) | YES | CONF only (per Phase 6 mandate — never adjusts raw score) |
-| Family history | Requested by brief; not quantified by any sourced paper | **NOT collected** | NO | CONF only (add as check-in field) |
+| Family history | Requested by brief; not quantified by any sourced paper | YES (session check-in, shipped Sprint 8) | YES | CONF only — condition-specific deduction table, see CCI.md Layer 4 |

@@ -115,6 +115,8 @@ def _rating_label(score):
 
 
 def _get_owned_session(user, assessment_id):
+    if isinstance(assessment_id, bool) or not isinstance(assessment_id, int):
+        raise AssessmentError('Assessment session not found.', 404)
     session = db.session.get(AssessmentSession, assessment_id)
     if session is None or session.user_id != user.id:
         raise AssessmentError('Assessment session not found.', 404)
@@ -285,6 +287,9 @@ def complete_session(user, assessment_id, metadata=None):
     session = _get_owned_session(user, assessment_id)
     if session.status == 'completed':
         raise AssessmentError('This assessment has already been completed.', 409)
+    completed_domains = {r.domain for r in session.results}
+    if not all(m in completed_domains for m in MODULE_ORDER):
+        raise AssessmentError('All 5 modules must be completed before finishing the assessment.', 409)
     metadata = _validate_metadata(metadata)
 
     _finalize_session(session)

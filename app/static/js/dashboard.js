@@ -540,7 +540,7 @@
           icon:  'box',
           low: [
             'Solve 3-D jigsaw puzzles or Rubik\'s Cube to train spatial reasoning.',
-            'Use mental rotation apps or spatial IQ puzzle books regularly.',
+            'Use mental rotation apps or spatial-reasoning puzzle books regularly.',
             'Practice map reading and navigating without GPS to build spatial memory.'
           ],
           mid: [
@@ -633,7 +633,7 @@
       lines.push(
         'Your cognitive profile reveals an overall score of ' + overall + '/100 — rated ' + rating.label + '. ' +
         (overall >= 85
-          ? name + ', your results reflect a well-functioning cognitive system performing above the norm across most domains.'
+          ? name + ', your results reflect a well-functioning cognitive system performing strongly across most domains.'
           : overall >= 70
             ? name + ', your results indicate a capable cognitive baseline with targeted areas available for further development.'
             : name + ', your results highlight several domains that would benefit from focused cognitive training and lifestyle adjustments.')
@@ -652,7 +652,7 @@
           top.label + ' stands out as your strongest domain at ' + top.score + ' — ' + desc + '. ' +
           (bottom.score < 75 && bottom.label !== top.label
             ? bottom.label + ' scored ' + bottom.score + ', presenting the most meaningful opportunity for improvement.'
-            : 'All other domains are performing within a healthy range.')
+            : 'All other domains are performing at a solid, consistent level.')
         );
       }
 

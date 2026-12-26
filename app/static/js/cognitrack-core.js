@@ -804,8 +804,10 @@
   CT.getNextModuleKey  = function () { return nextModuleInfo().key; };
 
   /* ══════════════════════════════════════════════════════════
-     UNIFIED RATING SCALE
-       90+   → Excellent  (↑ Above Average)
+     UNIFIED RATING SCALE (self-referenced, not norm-referenced —
+     CogniTrack has no population dataset to compare against, see
+     research/CCI.md)
+       90+   → Excellent
        75–89 → Good
        60–74 → Average
        <60   → Needs Review
@@ -813,10 +815,10 @@
 
   CT.getRating = function (score) {
     if (score >= 90) {
-      return { label: 'Excellent',    sub: '↑ Above Average',       cls: 'excellent'    };
+      return { label: 'Excellent',    sub: 'Strong Result',         cls: 'excellent'    };
     }
     if (score >= 75) {
-      return { label: 'Good',         sub: 'Within Normal Range',        cls: 'good'         };
+      return { label: 'Good',         sub: 'Solid Result',          cls: 'good'         };
     }
     if (score >= 60) {
       return { label: 'Average',      sub: 'Room for Improvement',       cls: 'average'      };

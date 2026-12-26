@@ -162,7 +162,7 @@
               <span class="user-label-optional">(optional)</span>
             </label>
             <select class="select" id="profile-hand" name="dominant_hand">
-              <option value="">Select dominant hand</option>
+              <option value="">Prefer not to say</option>
               {% set h = current_user.profile.dominant_hand if current_user.profile else '' %}
               <option value="right" {% if h == 'right' %}selected{% endif %}>Right</option>
               <option value="left" {% if h == 'left' %}selected{% endif %}>Left</option>

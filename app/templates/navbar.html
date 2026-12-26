@@ -89,7 +89,7 @@
                 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
                 <button type="submit" class="nav-profile__item nav-profile__item--danger" role="menuitem">
                   <i data-lucide="log-out"></i>
-                  Logout
+                  Log Out
                 </button>
               </form>
             </div>
@@ -111,7 +111,7 @@
                 Create Account
               </a>
               <a href="{{ url_for('auth.login') }}" class="nav-account__signin" role="menuitem">
-                Already have an account? <strong>Sign In</strong>
+                Already have an account? <strong>Log In</strong>
               </a>
             </div>
           </div>
@@ -165,14 +165,14 @@
           <li>
             <form method="post" action="{{ url_for('auth.logout') }}">
               <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
-              <button type="submit" class="mobile-nav__link mobile-nav__link--danger">Logout</button>
+              <button type="submit" class="mobile-nav__link mobile-nav__link--danger">Log Out</button>
             </form>
           </li>
         {% else %}
           <li class="mobile-nav__account">
             <span class="mobile-nav__account-label">Account</span>
             <a href="{{ url_for('auth.register') }}" class="btn btn--primary btn--pill w-full">Create Account</a>
-            <a href="{{ url_for('auth.login') }}" class="mobile-nav__link mobile-nav__signin">Already have an account? <strong>Sign In</strong></a>
+            <a href="{{ url_for('auth.login') }}" class="mobile-nav__link mobile-nav__signin">Already have an account? <strong>Log In</strong></a>
           </li>
         {% endif %}
       </ul>
