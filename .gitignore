@@ -43,3 +43,7 @@ Thumbs.db
 *.bak
 *.tmp
 *.orig
+
+# Copyrighted papers: local reading copies only
+Papers/papers/
+Papers/papers.zip
